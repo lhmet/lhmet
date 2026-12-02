@@ -2,8 +2,10 @@ Hi there, we're the Hydrometeorology Laboratory at UFSM.
 Here we share our R code and are open to collaboration.
 
 
-![LHMET's GitHub stats](https://github-readme-stats.vercel.app/api?username=lhmet&count_private=false&show_icons=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lhmet&hide_progress=true)
+![LHMET's GitHub stats](./profile/stats.svg)
+![Primary languages by repository](./profile/top-langs.svg)
+
+Public GitHub data as of December 1, 2026.
 
 
 
