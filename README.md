@@ -5,7 +5,7 @@ Here we share our R code and are open to collaboration.
 ![LHMET's GitHub stats](./profile/stats.svg)
 ![Languages in original public repositories, counted by repository](./profile/public-repository-languages.svg)
 
-Public GitHub data as of December 1, 2026.
+The summary is a snapshot from December 1, 2026. The language card is checked daily.
 
 
 

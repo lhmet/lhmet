@@ -1,0 +1,29 @@
+name: Update profile languages
+
+on:
+  schedule:
+    - cron: '23 9 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-languages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Generate languages card
+        run: python3 profile/generate_languages.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Save changed card
+        run: |
+          git add -- profile/public-repository-languages.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update profile languages card'
+          git push
